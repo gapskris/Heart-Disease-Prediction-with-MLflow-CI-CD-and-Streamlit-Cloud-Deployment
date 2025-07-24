@@ -6,7 +6,7 @@ An end-to-end machine learning project to predict the likelihood of heart diseas
 
 ## 🚀 Live Demo
 
-🌐 [View App on Streamlit Cloud](https://<your-app-url>.streamlit.app)
+🌐 [View App on Streamlit Cloud](https://nj7fxaqqstfvuqneujzkhq.streamlit.app/)
 
 ---
 
