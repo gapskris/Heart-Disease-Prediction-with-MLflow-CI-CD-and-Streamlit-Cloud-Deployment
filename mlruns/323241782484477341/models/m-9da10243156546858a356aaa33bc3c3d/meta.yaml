@@ -1,0 +1,10 @@
+artifact_location: file:///Users/jeevithads/Desktop/heart_disease_prediction/mlruns/323241782484477341/models/m-9da10243156546858a356aaa33bc3c3d/artifacts
+creation_timestamp: 1752047452665
+experiment_id: '323241782484477341'
+last_updated_timestamp: 1752047454116
+model_id: m-9da10243156546858a356aaa33bc3c3d
+model_type: null
+name: DecisionTree_model
+source_run_id: 2c6509ed05ba4352b7885b5a14cfd890
+status: 2
+status_message: null

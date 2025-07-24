@@ -1,0 +1,10 @@
+artifact_location: file:///Users/jeevithads/Desktop/heart_disease_prediction/mlruns/323241782484477341/models/m-944dc24f7d67488198fc4d24f6055e99/artifacts
+creation_timestamp: 1752047456817
+experiment_id: '323241782484477341'
+last_updated_timestamp: 1752047458324
+model_id: m-944dc24f7d67488198fc4d24f6055e99
+model_type: null
+name: Randomforest_evaluated
+source_run_id: b51503524784419f84901884b9363d50
+status: 2
+status_message: null

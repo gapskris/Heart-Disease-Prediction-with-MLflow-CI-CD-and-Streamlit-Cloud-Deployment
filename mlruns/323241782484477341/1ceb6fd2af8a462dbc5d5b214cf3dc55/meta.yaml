@@ -1,0 +1,14 @@
+artifact_uri: file:///Users/jeevithads/Desktop/heart_disease_prediction/mlruns/323241782484477341/1ceb6fd2af8a462dbc5d5b214cf3dc55/artifacts
+end_time: 1752046612858
+entry_point_name: ''
+experiment_id: '323241782484477341'
+lifecycle_stage: active
+run_id: 1ceb6fd2af8a462dbc5d5b214cf3dc55
+run_name: XGBoost_training
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1752046609694
+status: 3
+tags: []
+user_id: jeevithads

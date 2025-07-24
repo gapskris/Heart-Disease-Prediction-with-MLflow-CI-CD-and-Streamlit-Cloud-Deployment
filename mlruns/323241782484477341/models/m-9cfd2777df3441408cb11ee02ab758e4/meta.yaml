@@ -1,0 +1,10 @@
+artifact_location: file:///Users/jeevithads/Desktop/heart_disease_prediction/mlruns/323241782484477341/models/m-9cfd2777df3441408cb11ee02ab758e4/artifacts
+creation_timestamp: 1752041216827
+experiment_id: '323241782484477341'
+last_updated_timestamp: 1752041218478
+model_id: m-9cfd2777df3441408cb11ee02ab758e4
+model_type: null
+name: Xgboost_evaluated
+source_run_id: 3ee6c5c406ce46e6819652cef4cbd93e
+status: 2
+status_message: null
