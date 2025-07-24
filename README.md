@@ -2,19 +2,19 @@
 
 An end-to-end machine learning project to predict the likelihood of heart disease using patient health metrics. The pipeline includes data preprocessing, model training with MLflow tracking, and a deployed Streamlit app with CI/CD integration via GitHub Actions.
 
----
+
 
 ## 🚀 Live Demo
 
 🌐 [View App on Streamlit Cloud](https://nj7fxaqqstfvuqneujzkhq.streamlit.app/)
 
----
+
 
 ## 📌 Project Overview
 
 This project uses a classification approach to predict **"Low Risk"** or **"High Risk"** of heart disease based on features like age, blood pressure, cholesterol, etc.
 
----
+
 
 ## 🎯 Objectives
 
@@ -24,7 +24,7 @@ This project uses a classification approach to predict **"Low Risk"** or **"High
 - Serve predictions via a Streamlit web app
 - Automate deployments with GitHub Actions + Streamlit Cloud
 
----
+
 
 ## 🛠️ Tech Stack
 
@@ -38,10 +38,6 @@ This project uses a classification approach to predict **"Low Risk"** or **"High
 | Data Handling    | pandas, NumPy                               |
 | Visualization    | matplotlib, seaborn                         |
 
----
-
-
----
 
 ## 🔁 Workflow Summary
 
@@ -52,8 +48,6 @@ This project uses a classification approach to predict **"Low Risk"** or **"High
 5. Select best model based on ROC-AUC
 6. Deploy `app.py` on Streamlit Cloud
 7. Auto-deploy with every GitHub push using GitHub Actions
-
----
 
 ## 🔍 Sample Prediction Output
 
@@ -66,7 +60,6 @@ Streamlit UI allows users to:
   - ✅ **"Low Risk"**
   - ⚠️ **"High Risk"**
 
----
 
 ## 📈 Model Performance (Sample)
 
@@ -78,7 +71,6 @@ Streamlit UI allows users to:
 
 🔖 Logged to MLflow Registry
 
----
 
 ## ✅ Key Highlights
 
@@ -89,7 +81,6 @@ Streamlit UI allows users to:
 - 🖥️ Streamlit app for real-time predictions
 - 🔁 CI/CD with GitHub Actions + Streamlit Cloud
 
----
 
 ## 🛡️ CI/CD with GitHub Actions
 
@@ -99,7 +90,6 @@ A workflow file `ci.yml` runs checks to:
 - ✅ Optionally run tests (can be added)
 - ✅ Auto-deploy to Streamlit Cloud (on push to `main`)
 
----
 
 ## 📦 How to Run Locally
 
