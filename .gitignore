@@ -1,0 +1,23 @@
+# Byte-compiled / optimized files
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environment
+env/
+.venv/
+
+# MLflow tracking
+mlruns/
+
+# Streamlit local config
+.streamlit/
+
+# IDE and OS files
+.DS_Store
+.vscode/
+.idea/
+*.log
+
+# Jupyter
+.ipynb_checkpoints/
