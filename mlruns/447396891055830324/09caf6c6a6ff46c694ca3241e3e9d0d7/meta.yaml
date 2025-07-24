@@ -1,0 +1,14 @@
+artifact_uri: file:///Users/jeevithads/Desktop/heart_disease_prediction/mlruns/447396891055830324/09caf6c6a6ff46c694ca3241e3e9d0d7/artifacts
+end_time: 1753340192902
+entry_point_name: ''
+experiment_id: '447396891055830324'
+lifecycle_stage: active
+run_id: 09caf6c6a6ff46c694ca3241e3e9d0d7
+run_name: Randomforest_evaluation
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1753340191244
+status: 3
+tags: []
+user_id: jeevithads
